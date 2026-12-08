@@ -27,6 +27,20 @@ cargo test
 
 `--pdd` and `--sdd` are optional for `review`. Without them the PDD / SDD categories are marked N/A.
 
+### Web UI (upload flow)
+
+```powershell
+cargo run -- serve --port 8080 --data web_data
+```
+
+Open `http://127.0.0.1:8080/` (localhost only):
+
+1. Upload or paste your PDD (`.md`, `.txt`, `.docx`). The agent runs Design Mode and shows the flowchart, SDD, exception matrix and downloads.
+2. Upload the solution ZIP on that page. The agent reviews it against your PDD and the generated SDD and opens the dashboard.
+3. `/history` lists earlier sessions.
+
+
+
 ## Source layout
 
 | File | Requirement heading |
